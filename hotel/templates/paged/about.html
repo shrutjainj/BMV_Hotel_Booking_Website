@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %} About Us {% endblock %}
+
+{% block content %}
+
+<!-- HERO / INTRO -->
+<section class="bg-gray-100 py-16">
+    <div class="max-w-6xl mx-auto text-center px-6">
+        <h1 class="text-4xl font-bold text-gray-900">About Our Hotel</h1>
+        <p class="text-lg text-gray-600 mt-4">
+            Experience luxury, comfort, and world-class hospitality.
+        </p>
+    </div>
+</section>
+
+<!-- MAIN ABOUT SECTION -->
+<section class="py-16 max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12">
+
+    <!-- Image -->
+    <div>
+        <img src="{% static 'images/about.jpg' %}" 
+             class="rounded-lg shadow-lg w-full object-cover">
+    </div>
+
+    <!-- Content -->
+    <div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Welcome to Blue Hotel</h2>
+        <p class="text-gray-700 leading-relaxed mb-4">
+            At Blue Hotel, we believe in offering the perfect blend of elegance and comfort. 
+            Whether you're traveling for business or leisure, our premium rooms and exceptional service ensure 
+            a memorable stay.
+        </p>
+
+        <p class="text-gray-700 leading-relaxed mb-4">
+            We pride ourselves on hospitality, cleanliness, and modern design. 
+            From spacious luxury rooms to delicious dining experiences, we make sure your stay is special.
+        </p>
+
+        <p class="text-gray-700 leading-relaxed">
+            We look forward to hosting you soon. Your comfort is our priority.
+        </p>
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+<section class="bg-white py-16">
+    <div class="max-w-6xl mx-auto px-6">
+
+        <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">
+            Why Choose Us?
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <div class="text-center">
+                <span class="text-5xl text-blue-600">🏨</span>
+                <h3 class="text-xl font-semibold mt-4">Luxury Rooms</h3>
+                <p class="text-gray-600">Beautifully designed rooms with premium amenities.</p>
+            </div>
+
+            <div class="text-center">
+                <span class="text-5xl text-blue-600">🛎️</span>
+                <h3 class="text-xl font-semibold mt-4">24/7 Service</h3>
+                <p class="text-gray-600">Friendly staff always ready to assist you.</p>
+            </div>
+
+            <div class="text-center">
+                <span class="text-5xl text-blue-600">🍽️</span>
+                <h3 class="text-xl font-semibold mt-4">Fine Dining</h3>
+                <p class="text-gray-600">Delicious meals crafted by expert chefs.</p>
+                
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

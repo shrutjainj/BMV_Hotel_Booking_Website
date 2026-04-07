@@ -1,0 +1,86 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Hotel{% endblock %}</title>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="{% static 'css/dist/styles.css' %}">
+</head>
+
+<body class="bg-gray-50">
+
+   <!-- Navbar -->
+<nav class="bg-white shadow py-4">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+        <!-- Logo -->
+        <h1 class="text-2xl font-bold text-blue-600">TM HOTEL</h1>
+
+        <!-- Navigation Links -->
+        <div class="space-x-6 text-lg hidden md:flex">
+            <a href="/" class="hover:text-blue-600">Home</a>
+            <a href="/rooms/" class="hover:text-blue-600">Rooms</a>
+            <a href="/booking/" class="hover:text-blue-600">Booking</a>
+        </div>
+
+        <!-- Search Bar -->
+        <form method="GET" action="/rooms/" class="flex items-center">
+            <input 
+                type="text" 
+                name="search"
+                placeholder="Search rooms..."
+                class="border border-gray-300 rounded-16-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            >
+            <button class="bg-blue-600 text-white px-3 py-2 rounded-r-md hover:bg-blue-700">
+                Search
+            </button>
+        </form>
+</nav>
+
+
+    {% block content %}{% endblock %}
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-gray-900 text-gray-300 mt-10 py-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-6">
+
+            <!-- About -->
+            <div>
+                <h3 class="text-xl font-semibold mb-3 text-white">Blue Hotel</h3>
+                <p class="text-gray-400">
+                    Experience luxury & comfort. We provide premium rooms and exceptional service.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-xl font-semibold mb-3 text-white">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="/" class="hover:text-white">Home</a></li>
+                    <li><a href="/rooms/" class="hover:text-white">Rooms</a></li>
+                    <li><a href="/booking/" class="hover:text-white">Booking</a></li>
+                    <li><a href="/about/" class="hover:text-white">About</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h3 class="text-xl font-semibold mb-3 text-white">Contact Us</h3>
+                <p>Bhopal, India</p>
+                <p>📞 9009515767</p>
+                <p>✉️ support@bluehotel.com</p>
+            </div>
+
+        </div>
+        <div class="text-center py-4 mt-6 border-t border-gray-700 text-gray-400">
+            © 2025 TM Hotel — All Rights Reserved.
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{% load tailwind_tags %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Management</title>
+    {% tailwind_css %}
+</head>
+<body class="bg-gray-100">
+
+    <nav class="bg-white shadow p-4">
+        <h1 class="text-2xl font-bold text-gray-800">
+            Royal Haven Hotel
+        </h1>
+    </nav>
+
+    <header class="text-center py-20 bg-gradient-to-r from-emerald-400 to-blue-500 text-white">
+        <h1 class="text-5xl font-bold mb-4">Welcome to Royal Haven</h1>
+        <p class="text-xl">Your comfort is our priority</p>
+    </header>
+
+    <section class="max-w-5xl mx-auto py-10">
+        <h2 class="text-3xl font-semibold mb-6">Our Rooms</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-4 shadow rounded-lg">
+                <img src="https://images.pexels.com/photos/262048/pexels-photo-262048.jpeg"
+                     class="rounded mb-3"/>
+                <h3 class="text-xl font-bold">Deluxe Room</h3>
+                <p class="text-gray-600">Luxury comfort for your stay.</p>
+            </div>
+
+            <div class="bg-white p-4 shadow rounded-lg">
+                <img src="https://images.pexels.com/photos/1571453/pexels-photo-1571453.jpeg"
+                     class="rounded mb-3"/>
+                <h3 class="text-xl font-bold">Family Suite</h3>
+                <p class="text-gray-600">Perfect for families.</p>
+            </div>
+
+            <div class="bg-white p-4 shadow rounded-lg">
+                <img src="https://images.pexels.com/photos/1454806/pexels-photo-1454806.jpeg"
+                     class="rounded mb-3"/>
+                <h3 class="text-xl font-bold">Presidential Suite</h3>
+                <p class="text-gray-600">Ultimate luxury experience.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

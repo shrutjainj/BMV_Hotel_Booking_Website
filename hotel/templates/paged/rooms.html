@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %} Rooms {% endblock %}
+
+{% block content %}
+<div class="max-w-7xl mx-auto py-10">
+
+    <h1 class="text-3xl font-bold text-gray-800 mb-6">Available Rooms</h1>
+    {% if rooms %}
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {% for room in rooms %}
+        <div class="bg-white shadow rounded-lg overflow-hidden hover:scale-105 transition">
+
+            <img src="{{ room.image.url }}" class="w-full h-56 object-cover" />
+
+            <div class="p-5">
+                <h2 class="text-xl font-semibold">{{ room.title }}</h2>
+                
+                <p class="text-gray-600 text-sm mt-2">{{ room.description|slice:":100" }}...</p>
+
+                <p class="text-lg font-bold text-blue-600 mt-3">₹ {{ room.price }}</p>
+
+                <a href="{% url 'room_detail' room.id %}"
+
+                   class="block mt-4 bg-blue-600 text-white text-center py-2 rounded hover:bg-blue-700">
+                    View Detail
+                </a>
+            </div>
+
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="text-gray-500 text-lg"> No rooms are that available</p>
+    
+    {%endif %}
+
+</div>
+{% endblock %}

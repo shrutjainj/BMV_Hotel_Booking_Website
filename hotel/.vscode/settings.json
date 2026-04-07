@@ -1,0 +1,10 @@
+{
+    "python.defaultInterpreterPath": "I:/8 Hotel management python django website/hotel/venv/Scripts/python.exe",
+    "python.pythonPath": "I:/8 Hotel management python django website/hotel/venv/Scripts/python.exe",
+    "python.analysis.extraPaths": [
+        "I:/8 Hotel management python django website/hotel"
+    ],
+    "python.languageServer": "Pylance",
+    "python.analysis.useLibraryCodeForTypes": true,
+    "python.analysis.typeCheckingMode": "off"
+}
